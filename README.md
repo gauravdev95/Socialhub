@@ -1,4 +1,4 @@
-# SocialHub AI — Personal Social Media Management (Development Build v0.3.0)
+# SocialHub AI — Personal Social Media Management (Development Build v0.3.1)
 
 Private, single-user app for Gaurav Yadav / Gaurav With Ai. Platforms: Instagram, X, Facebook, YouTube only — **no WhatsApp**.
 
@@ -28,7 +28,7 @@ npm run export           # expo export (static bundle)
 npm start                # Expo Go / emulator; set API URL in Settings:
 # emulator -> http://10.0.2.2:8000 ; physical device -> your PC LAN IP:8000 (never localhost)
 ```
-Android APK: built 13 Dec 2026 — `socialhub-ai-v0.3.0.apk` (86 MB, v0.3.0 / versionCode 2, EAS build `e0bf410a`), see `docs/android-build.md` and `DEVELOPMENT_STATUS.md`. Not yet tested on a real phone.
+Android APK: rebuilt 13 Dec 2026 — `socialhub-ai-v0.3.1.apk` (86 MB, v0.3.1 / versionCode 3, EAS build `162eaf89`), with the live backend `https://socialhub-ai-backend.onrender.com` as the default API URL, see `docs/android-build.md` and `DEVELOPMENT_STATUS.md`. Uninstall v0.3.0 first. Not yet tested on a real phone.
 
 ## Docs
 - `docs/architecture.md` — Phase 0 audit, architecture, data model
