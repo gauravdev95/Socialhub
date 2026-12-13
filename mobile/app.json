@@ -12,7 +12,7 @@
         "READ_MEDIA_IMAGES",
         "READ_MEDIA_VIDEO"
       ],
-      "versionCode": 2
+      "versionCode": 3
     },
     "experiments": {
       "typedRoutes": true
@@ -32,7 +32,7 @@
       "resizeMode": "cover"
     },
     "userInterfaceStyle": "dark",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "extra": {
       "eas": {
         "projectId": "1e9c8b37-6373-4b33-9391-a8add73e6d36"

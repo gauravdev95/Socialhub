@@ -1,9 +1,10 @@
 /** API client for the FastAPI backend. Base URL is configurable in Settings
- *  (stored locally) and defaults to http://10.0.2.2:8000 for the Android
- *  emulator, or http://127.0.0.1:8000 on a device on the same network via LAN IP.
+ *  (stored locally) and defaults to the live Render backend
+ *  https://socialhub-ai-backend.onrender.com. For local dev, override it in
+ *  Settings to http://10.0.2.2:8000 (Android emulator) or your LAN IP.
  *  The OpenAI key is NEVER sent from or stored in this app. */
 import * as SecureStore from "expo-secure-store";
-export const DEFAULT_API_URL = "http://10.0.2.2:8000";
+export const DEFAULT_API_URL = "https://socialhub-ai-backend.onrender.com";
 let baseUrl = DEFAULT_API_URL;
 let token: string | null = null;
 export async function initApi() {

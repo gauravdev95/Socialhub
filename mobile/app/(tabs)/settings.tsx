@@ -15,8 +15,8 @@ export default function Settings() {
   return (<ScrollView style={{ backgroundColor: "#12121a" }} contentContainerStyle={S.screen}>
     <Text style={S.title}>Settings</Text><Text style={S.sub}>Backend connection, preferences and what is still missing for real publishing.</Text>
     <Text style={[S.sub, { marginTop: 12, fontWeight: "700", color: "#f2f2f7" }]}>API base URL</Text>
-    <TextInput style={S.input} value={url} onChangeText={setUrl} autoCapitalize="none" placeholder="http://10.0.2.2:8000" placeholderTextColor="#9a9ab0" />
-    <Text style={S.sub}>Emulator: http://10.0.2.2:8000 · Physical device: your computer LAN IP, e.g. http://192.168.1.5:8000 — never use localhost as the production URL.</Text>
+    <TextInput style={S.input} value={url} onChangeText={setUrl} autoCapitalize="none" placeholder="https://socialhub-ai-backend.onrender.com" placeholderTextColor="#9a9ab0" />
+    <Text style={S.sub}>Default: https://socialhub-ai-backend.onrender.com (live backend). For local dev only: emulator http://10.0.2.2:8000 or your computer LAN IP, e.g. http://192.168.1.5:8000 — never use localhost as the production URL.</Text>
     <Pressable style={S.btn} onPress={saveUrl}><Text style={S.btnText}>Save API URL</Text></Pressable>
     <Pressable style={S.btnSecondary} onPress={() => setDemoMode(!demoMode)}><Text style={S.btnText}>Development mode: {demoMode ? "ON" : "OFF"} (tap to toggle)</Text></Pressable>
     <Pressable style={S.card} onPress={() => Alert.alert("Still needed for real publishing", "1. Meta developer app (Instagram + Facebook Page)\n2. X developer app + paid API tier for writes\n3. Google Cloud OAuth (YouTube Data API v3) + quota\n4. OPENAI_API_KEY on the backend\nSee docs/oauth-setup.md in the repo.") }><Text style={S.cardTitle}>What is still needed for real publishing?</Text><Text style={S.cardBody}>Tap to see the exact developer-app and credential checklist.</Text></Pressable>
