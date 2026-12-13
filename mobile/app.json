@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#12121a",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "package": "com.gauravdev95.socialhubai",
+      "permissions": [
+        "INTERNET",
+        "READ_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO"
+      ],
+      "versionCode": 2
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "icon": "./assets/icon.png",
+    "name": "SocialHub AI",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-router",
+      "expo-image-picker"
+    ],
+    "scheme": "socialhubai",
+    "slug": "socialhub-ai",
+    "splash": {
+      "backgroundColor": "#12121a",
+      "image": "./assets/splash.png",
+      "resizeMode": "cover"
+    },
+    "userInterfaceStyle": "dark",
+    "version": "0.3.0",
+    "extra": {
+      "eas": {
+        "projectId": "1e9c8b37-6373-4b33-9391-a8add73e6d36"
+      }
+    }
+  }
+}

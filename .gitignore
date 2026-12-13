@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+backend/socialhub.db
+backend/test_socialhub.db
+backend/media/
+backend/.env
+mobile/.expo/
+mobile/dist/
+mobile/android/
+mobile/ios/
+*.apk
+.DS_Store

@@ -1,0 +1,21 @@
+# Production-shaped stack. NOT required for local dev (SQLite + in-process scheduler).
+# Docker is NOT installed on the dev VM (verified 13 Dec 2026), so this file is
+# provided for a machine/server that has Docker. Run: docker compose up --build
+services:
+  db:
+    image: postgres:16
+    environment: { POSTGRES_USER: socialhub, POSTGRES_PASSWORD: CHANGE_ME, POSTGRES_DB: socialhub }
+    volumes: [pgdata:/var/lib/postgresql/data]
+    ports: ["5432:5432"]
+  redis:
+    image: redis:7
+    ports: ["6379:6379"]
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg2://socialhub:CHANGE_ME@db:5432/socialhub
+      REDIS_URL: redis://redis:6379/0
+    env_file: backend/.env
+    ports: ["8000:8000"]
+    depends_on: [db, redis]
+volumes: { pgdata: {} }
